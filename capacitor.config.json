@@ -1,0 +1,9 @@
+{
+  "appId": "br.com.cardapiodacasa.comandas",
+  "appName": "COMANDAS+ON",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  }
+}
